@@ -1,0 +1,28 @@
+{
+  "period": "December 2026",
+  "customer": {
+    "name": "Alpine Retail"
+  },
+  "items": [
+    {
+      "description": "Consulting",
+      "quantity": 4,
+      "unitPrice": 125
+    },
+    {
+      "description": "Training",
+      "quantity": 2,
+      "unitPrice": 175
+    },
+    {
+      "description": "Support",
+      "quantity": 6,
+      "unitPrice": 45
+    },
+    {
+      "description": "Hosting",
+      "quantity": 12,
+      "unitPrice": 15
+    }
+  ]
+}

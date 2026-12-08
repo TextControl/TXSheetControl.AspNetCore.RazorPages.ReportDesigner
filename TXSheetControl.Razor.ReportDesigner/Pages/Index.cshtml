@@ -1,0 +1,11 @@
+@page
+@model IndexModel
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Excel Report Designer</title><link rel="icon" href="data:,"><link rel="stylesheet" href="~/sample.css"></head><body><main>
+    <header><div><p class="eyebrow">ASP.NET CORE RAZOR PAGES · TX SHEET CONTROL</p><h1>Design an Excel template, preview a PDF</h1><p>Named merge fields · repeating service rows · saved template</p></div><span class="badge">.NET 10</span></header>
+    <section class="actions"><button id="bindings" disabled>Configure merge fields and row block</button><button id="save" disabled>Save template</button><button id="reload" disabled>Reload template</button><button id="preview" disabled>Merge JSON and preview PDF</button></section>
+    <p id="status" class="status" role="status">Starting designer…</p>
+    @Html.AntiForgeryToken()
+    <script src="~/designer.js"></script>
+    <tx-sheet-control id="designer" height="590" options="Model.Options"/>
+</main></body></html>
